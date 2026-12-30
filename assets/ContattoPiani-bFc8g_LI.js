@@ -1,0 +1,1 @@
+import{N as e}from"./query-vjC4rgMe.js";import{p as t}from"./ui-CLc0Boul.js";import{t as n}from"./jsx-runtime-BVQXJMCF.js";var r=n(),i=`info@enident.it`;function a({className:n=``}){let i=e()??`info@enident.it`;return(0,r.jsx)(`span`,{className:n,"data-contatto-piani":!0,children:t(`abbonamento.contatta_con`,{contatto:i})})}export{a as n,i as t};
